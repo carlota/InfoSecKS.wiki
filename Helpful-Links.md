@@ -11,7 +11,7 @@ After the Challenger explosion, Congress tasked NASA with creating a central kno
 
 
 # Books
-**Links go to Amazon**
+_Links go to Amazon_
 [Cultures and Organizations: Software of the Mind (Hofstede, Hofstede, & Minkov)](https://www.amazon.com/Cultures-Organizations-Software-Third-Edition/dp/0071664181)
 [Knowledge Management: A Theoretical and Practical Guide for Knowledge Management in Your Organization (Emil Hajric)](https://www.amazon.com/Knowledge-Management-Theoretical-Practical-Organization-ebook/dp/B07JZJWHBS/)
 [Sharing Hidden Know-How (Katrina Pugh)](https://www.amazon.com/Sharing-Hidden-Know-How-Managers-Knowledge/dp/0470876816)
