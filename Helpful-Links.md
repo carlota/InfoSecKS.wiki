@@ -1,5 +1,5 @@
 # Web Resources
-**KM from A-Z (Emil Hajiric)**: [https://www.knowledge-management-tools.net](https://www.knowledge-management-tools.net)
+**KM from A-Z (Emil Hajric)**: [https://www.knowledge-management-tools.net](https://www.knowledge-management-tools.net)
 
 # NASA's amazing KM resources
 After the Challenger explosion, Congress tasked NASA with creating a central knowledge management group to help prevent such catastrophes in the future. They have many excellent public KM resources (that are also just cool because NASA!).
@@ -11,11 +11,15 @@ After the Challenger explosion, Congress tasked NASA with creating a central kno
 
 
 # Books
+**Links go to Amazon**
+[Cultures and Organizations: Software of the Mind (Hofstede, Hofstede, & Minkov)](https://www.amazon.com/Cultures-Organizations-Software-Third-Edition/dp/0071664181)
+[Knowledge Management: A Theoretical and Practical Guide for Knowledge Management in Your Organization (Emil Hajric)](https://www.amazon.com/Knowledge-Management-Theoretical-Practical-Organization-ebook/dp/B07JZJWHBS/)
+[Sharing Hidden Know-How (Katrina Pugh)](https://www.amazon.com/Sharing-Hidden-Know-How-Managers-Knowledge/dp/0470876816)
+[Smart Leaders, Smarter Teams (Roger Schwarz)](https://www.amazon.com/Smart-Leaders-Smarter-Teams-Unstuck/dp/0787988731)
 
 # Advanced Degree offerings
 **MS Information & Knowledge Strategy, Columbia University**
 [http://sps.columbia.edu/information-and-knowledge-strategy](http://sps.columbia.edu/information-and-knowledge-strategy)
 
 **Stan Garfield's look at KM-related PhDs**
-
 [https://medium.com/@stangarfield/getting-a-phd-in-knowledge-management-and-10-possible-research-topics-3f01281eea98](https://medium.com/@stangarfield/getting-a-phd-in-knowledge-management-and-10-possible-research-topics-3f01281eea98)
