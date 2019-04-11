@@ -1,6 +1,8 @@
 # Web Resources
 **KM from A-Z (Emil Hajric)**: [https://www.knowledge-management-tools.net](https://www.knowledge-management-tools.net)
 
+**KM resources/podcasts curated by Stan Garfield**: [https://sites.google.com/site/stangarfield/](https://sites.google.com/site/stangarfield/)
+
 # NASA's amazing KM resources
 After the Challenger explosion, Congress tasked NASA with creating a central knowledge management group to help prevent such catastrophes in the future. They have many excellent public KM resources (that are also just cool because NASA!).
 
