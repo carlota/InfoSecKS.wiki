@@ -13,9 +13,9 @@ After the Challenger explosion, Congress tasked NASA with creating a central kno
 # Books
 
 # Advanced Degree offerings
-MS Information & Knowledge Strategy, Columbia University
-This is the route I went; it can be tough to get into, but it's very worth the effort!
+**MS Information & Knowledge Strategy, Columbia University**
 [http://sps.columbia.edu/information-and-knowledge-strategy](http://sps.columbia.edu/information-and-knowledge-strategy)
 
-# Stan Garfield's look at KM-related PhDs
+**Stan Garfield's look at KM-related PhDs**
+
 [https://medium.com/@stangarfield/getting-a-phd-in-knowledge-management-and-10-possible-research-topics-3f01281eea98](https://medium.com/@stangarfield/getting-a-phd-in-knowledge-management-and-10-possible-research-topics-3f01281eea98)
