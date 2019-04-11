@@ -6,7 +6,7 @@ Knowledge strategy is about aligning people, processes and technology. In my 20+
 
 1. **If we build it, they will come.** Pretty much every company I've ever helped stands up a tool or suite of tools that they either used at previous company, or that tick a bunch of boxes defined by IT and maybe (if you're lucky) a small pool of users. High level strategy, the integration with business processes and corporate culture, and current or desired ecosystem are almost never considered. Unsurprisingly, these installations end up falling short of expectations.
 
-2. **Everyone is responsible - so no is responsible.** Usually everyone is expected to contribute content, but not  tasked with keeping that content up to date, or archiving old content to keep it from surfacing on search. And even if there is an expectation there, that work is best done by a knowledge specialist so the contributors can focus on their core function.
+2. **Everyone is responsible - so no is responsible.** Usually everyone is expected to contribute content, but not  tasked with keeping that content up to date, or archiving old content to keep it from surfacing on search. And even if there is an expectation there, that work is best done by a knowledge specialist so the contributors can focus on their core function. I recommend having at least one person dedicated to KM; ideally, KM is it's own business unit, much like IT or Security.
 
 3. **People don't want to be wrong in writing.** This could be an affect of the country/regional social culture, the corporate culture, individuals' insecurities, or some combination of all three. Creating a safe environment for people to put ideas out that can be corrected, refined or evolved is critical
 
