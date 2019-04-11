@@ -13,5 +13,7 @@ Knowledge strategy is about aligning people, processes and technology. In my 20+
 With this wiki, I'll share resources I find valuable, and begin refining them over time with a security lens. My goal is to have a set of tools any security team can leverage to make the lives/work of their employees and/or customers better, giving back to an industry and community that has done so much for me.
 
 -Carlota Sage
+
 [https://twitter.com/carlotasage](https://twitter.com/carlotasage)
+
 [https://www.linkedin.com/in/carlotasage/](https://www.linkedin.com/in/carlotasage/)
