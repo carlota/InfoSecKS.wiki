@@ -12,10 +12,22 @@ After the Challenger explosion, Congress tasked NASA with creating a central kno
 
 # Books
 _Links go to Amazon_
+
+[Collaboration (Morten Hansen)](https://smile.amazon.com/gp/product/B004OC07NU/)
+
 [Cultures and Organizations: Software of the Mind (Hofstede, Hofstede, & Minkov)](https://www.amazon.com/Cultures-Organizations-Software-Third-Edition/dp/0071664181)
+
 [Knowledge Management: A Theoretical and Practical Guide for Knowledge Management in Your Organization (Emil Hajric)](https://www.amazon.com/Knowledge-Management-Theoretical-Practical-Organization-ebook/dp/B07JZJWHBS/)
+
+[The Knowledge Value Chain® Handbook (Tim Powell)](https://www.amazon.com/Knowledge-Value-Chain®-Handbook/dp/0979841429)
+
 [Sharing Hidden Know-How (Katrina Pugh)](https://www.amazon.com/Sharing-Hidden-Know-How-Managers-Knowledge/dp/0470876816)
+
 [Smart Leaders, Smarter Teams (Roger Schwarz)](https://www.amazon.com/Smart-Leaders-Smarter-Teams-Unstuck/dp/0787988731)
+
+[Strategic Conversations (Spender, Strong)](https://smile.amazon.com/gp/product/B00JXIICPK/)
+
+[Working Out Loud](John Stepper)
 
 # Advanced Degree offerings
 **MS Information & Knowledge Strategy, Columbia University**
