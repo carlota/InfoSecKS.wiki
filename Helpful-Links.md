@@ -1,7 +1,7 @@
 # Web Resources
-KM from A-Z (Emil Hajiric): [https://www.knowledge-management-tools.net](https://www.knowledge-management-tools.net)
+**KM from A-Z (Emil Hajiric)**: [https://www.knowledge-management-tools.net](https://www.knowledge-management-tools.net)
 
-NASA's amazing KM resources
+**NASA's amazing KM resources**
 After the Challenger explosion, Congress tasked NASA with creating a central knowledge management group to help prevent such catastrophes in the future. They have many excellent public KM resources (that are also just cool because NASA!).
 [NASA Office of the Chief Knowledge Officer](https://www.nasa.gov/offices/oce/divisions/chief_knowl.html)
 [NASA Appel Knowledge Services](https://appel.nasa.gov/knowledge-sharing/)
