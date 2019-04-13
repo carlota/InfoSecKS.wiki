@@ -4,7 +4,7 @@ This will be a collection of knowledge management and knowledge strategy resourc
 
 Knowledge strategy is about aligning people, processes and technology. In my 20+ years in enterprise architecture and knowledge management before launching my own consulting career, I almost always was hired because a company implemented a content management system, wiki, or other tool and were surprised when it failed. Every system has its strengths and limitations, but below are the problems I solved the most.
 
-## The Four Content/Collaboration Problems Solved by Knowledge Strategy
+## The Four Content/Collaboration Problems Solved by Implementing Knowledge Strategy
 
 1. **If we build it, they will come.** Pretty much every company I've ever helped stands up a tool or suite of tools that they either used at previous company, or that tick a bunch of boxes defined by IT and maybe (if you're lucky) a small pool of users. High level strategy, the integration with business processes and corporate culture, and current or desired ecosystem are almost never considered. Unsurprisingly, these installations end up falling short of expectations.
 
